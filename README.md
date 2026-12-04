@@ -1,0 +1,25 @@
+<img src="assets/suoying.png" width="80" height="80" alt="索映应用图标">
+
+# 索映 · Ceau Player
+
+用手机、平板或电视打开自己的 IPTV 直播源、家庭媒体库和本地视频。在电视上可以用遥控器按频道浏览节目单，给即将开播的节目设提醒，也可以从支持回看的直播源直接播放错过的节目。
+
+## 下载 Android 中文版
+
+| 你的设备 | 官方安装包 |
+| --- | --- |
+| Android 9 及以上的手机、平板或电视 | [下载正式版 APK · 0.19](https://github.com/akiralereal/suoying/releases/download/v0.19/suoying-0.19-200-universal.apk) |
+| Android 7.0–8.1 且支持 32 位 ARM 应用的电视盒子 | [下载兼容版 APK · 0.19](https://github.com/akiralereal/suoying/releases/download/v0.19/suoying-0.19-200-compat-universal.apk) |
+
+电视上可以把 APK 复制到 U 盘，用电视的文件管理器打开安装。每个版本的更新说明和文件校验值都在[发布记录](https://github.com/akiralereal/suoying/releases)中。
+
+## 其他平台
+
+| 设备 | 官方商店 |
+| --- | --- |
+| iPhone、iPad、Mac、Apple TV、Apple Watch、Apple Vision Pro | [在 App Store 查看 Ceau Player](https://apps.apple.com/cn/app/ceau-player/id6811592403) |
+| Windows 电脑 | [在 Microsoft Store 查看 Ceau](https://apps.microsoft.com/detail/9MXX2XP9K83N?hl=zh-CN) |
+
+Android 国际版目前在 Google Play 内部测试中。
+
+[索映官网](https://suoying.ceaule.com/) · [更新公告](https://t.me/iFansClub) · [用户交流群](https://t.me/iFansClubChat)
