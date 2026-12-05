@@ -9,6 +9,13 @@
   <img src="assets/android-preview.webp" alt="索映 Android 手机版，竖屏展示频道列表和单频道播放，横屏展示四路直播同屏。">
 </picture>
 
+<a href="assets/android-tv-home.webp">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/android-tv-home-compact.webp">
+    <img src="assets/android-tv-home-preview.webp" alt="索映 Android TV 新版频道首页预览：按分组浏览带封面的频道卡片，卡片下方显示当前节目，遥控器焦点位于「飞羽之境」。点击查看完整截图。">
+  </picture>
+</a>
+
 <a href="assets/android-tv-guide.webp">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/android-tv-preview-compact.webp">
