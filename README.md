@@ -4,10 +4,16 @@
 
 索映采用自研的 **CeauKit 播放引擎**，可以在手机、平板或电视上打开自己的 IPTV 直播源、家庭媒体库和本地视频。在电视上可以用遥控器按频道浏览节目单，给即将开播的节目设提醒，也可以从支持回看的直播源直接播放错过的节目。
 
+[查看电视首页](#电视首页) · [查看电视节目表](#电视节目表) · [下载 Android 中文版](#下载-android-中文版)
+
+## 手机频道与四路同屏
+
 <picture>
   <source media="(max-width: 640px)" srcset="assets/android-preview-compact.webp">
   <img src="assets/android-preview.webp" alt="索映 Android 手机版，竖屏展示频道列表和单频道播放，横屏展示四路直播同屏。">
 </picture>
+
+## 电视首页
 
 <a href="assets/android-tv-home.webp">
   <picture>
@@ -16,10 +22,14 @@
   </picture>
 </a>
 
+## 电视节目表
+
+下版界面预览。用遥控器上下切换频道、左右浏览节目，顶部会显示所选节目的播出时间和简介。点图可以查看完整截图。
+
 <a href="assets/android-tv-guide.webp">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/android-tv-preview-compact.webp">
-    <img src="assets/android-tv-preview.webp" alt="索映 Android TV 节目表，左侧是频道名，右侧按半小时时间轴排列节目。点击查看完整截图。">
+    <source media="(max-width: 640px)" srcset="assets/android-tv-schedule-compact.webp">
+    <img src="assets/android-tv-schedule-preview.webp" alt="索映 Android TV 节目表。左侧是频道封面与名称，右侧按播出时长排列节目。当前选中极光视界的《北境追光》，播出时间为 18:30 至 19:10。">
   </picture>
 </a>
 
