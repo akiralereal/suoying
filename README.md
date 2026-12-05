@@ -24,12 +24,12 @@
 
 ## 电视节目表
 
-下版界面预览。用遥控器上下切换频道、左右浏览节目，顶部会显示所选节目的播出时间和简介。点图可以查看完整截图。
+用遥控器上下切换频道、左右浏览节目，顶部会显示所选节目的播出时间和简介。点图可以查看完整截图。
 
-<a href="assets/android-tv-guide.webp">
+<a href="assets/android-tv-guide-021.webp">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/android-tv-schedule-compact.webp">
-    <img src="assets/android-tv-schedule-preview.webp" alt="索映 Android TV 节目表。左侧是频道封面与名称，右侧按播出时长排列节目。当前选中极光视界的《北境追光》，播出时间为 18:30 至 19:10。">
+    <source media="(max-width: 640px)" srcset="assets/android-tv-schedule-021-compact.webp">
+    <img src="assets/android-tv-schedule-021.webp" alt="索映 Android TV 节目表。左侧是频道封面与名称，右侧按播出时长排列节目。白色描边标出遥控器选中的《北境追光》，淡绿色底色标出正在播出的节目。">
   </picture>
 </a>
 
