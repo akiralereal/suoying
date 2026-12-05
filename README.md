@@ -6,9 +6,12 @@
 
 ![索映 Android 中文版界面：左侧为频道列表与单频道播放，右侧为四路直播同屏](assets/android-preview.webp)
 
-**Android TV · 电视节目表**
-
-![索映 Android TV 节目表示例：左侧是频道列表，右侧按半小时时间轴展示正在播出和即将播出的节目](assets/android-tv-guide.webp)
+<a href="assets/android-tv-guide.webp">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/android-tv-preview-compact.webp">
+    <img src="assets/android-tv-preview.webp" alt="索映 Android TV 节目表，左侧是频道名，右侧按半小时时间轴排列节目。点击查看完整截图。">
+  </picture>
+</a>
 
 ## 下载 Android 中文版
 
