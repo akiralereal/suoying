@@ -4,7 +4,10 @@
 
 索映采用自研的 **CeauKit 播放引擎**，可以在手机、平板或电视上打开自己的 IPTV 直播源、家庭媒体库和本地视频。在电视上可以用遥控器按频道浏览节目单，给即将开播的节目设提醒，也可以从支持回看的直播源直接播放错过的节目。
 
-![索映 Android 中文版界面：左侧为频道列表与单频道播放，右侧为四路直播同屏](assets/android-preview.webp)
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/android-preview-compact.webp">
+  <img src="assets/android-preview.webp" alt="索映 Android 手机版，竖屏展示频道列表和单频道播放，横屏展示四路直播同屏。">
+</picture>
 
 <a href="assets/android-tv-guide.webp">
   <picture>
