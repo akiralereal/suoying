@@ -2,9 +2,9 @@
 
 # 索映 · Ceau Player
 
-索映采用自研的 **CeauKit 播放引擎**，可以在手机、平板或电视上打开自己的 IPTV 直播源、家庭媒体库和本地视频。在电视上可以用遥控器按频道浏览节目单，给即将开播的节目设提醒，也可以从支持回看的直播源直接播放错过的节目。
+索映采用自研的 **CeauKit 播放引擎**，可以在手机、平板、电脑或电视上打开自己的 IPTV 直播源、家庭媒体库和本地视频。在电视上可以用遥控器按频道浏览节目单，给即将开播的节目设提醒，也可以从支持回看的直播源直接播放错过的节目。
 
-[查看电视首页](#电视首页) · [查看电视节目表](#电视节目表) · [下载 Android 中文版](#下载-android-中文版)
+[查看电视首页](#电视首页) · [查看电视节目表](#电视节目表) · [下载 Android 中文版](#下载-android-中文版) · [从应用商店下载](#从应用商店下载)
 
 ## 手机频道与四路同屏
 
@@ -42,13 +42,12 @@
 
 电视上可以把 APK 复制到 U 盘，用电视的文件管理器打开安装。每个版本的更新说明和文件校验值都在[发布记录](https://github.com/akiralereal/suoying/releases)中。
 
-## 其他平台
+## 从应用商店下载
 
-| 设备 | 官方商店 |
+| 平台与设备 | 官方商店 |
 | --- | --- |
-| iPhone、iPad、Mac、Apple TV、Apple Watch、Apple Vision Pro | [在 App Store 查看 Ceau Player](https://apps.apple.com/cn/app/ceau-player/id6811592403) |
-| Windows 电脑 | [在 Microsoft Store 查看 Ceau](https://apps.microsoft.com/detail/9MXX2XP9K83N?hl=zh-CN) |
-
-Android 国际版目前在 Google Play 内部测试中。
+| Android 国际版（手机、平板、Android TV、Google TV） | [在 Google Play 下载 Ceau Player](https://play.google.com/store/apps/details?id=com.ceaule.ceau) |
+| iPhone、iPad、Mac、Apple TV、Apple Watch、Apple Vision Pro | [在 App Store 下载 Ceau Player](https://apps.apple.com/cn/app/ceau-player/id6811592403) |
+| Windows 电脑 | [在 Microsoft Store 下载 Ceau](https://apps.microsoft.com/detail/9MXX2XP9K83N?hl=zh-CN) |
 
 [索映官网](https://suoying.ceaule.com/) · [更新公告](https://t.me/iFansClub) · [用户交流群](https://t.me/iFansClubChat)
