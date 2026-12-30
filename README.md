@@ -37,8 +37,8 @@
 
 | 你的设备 | 官方安装包 |
 | --- | --- |
-| Android 9 及以上的手机、平板或电视 | [下载正式版 APK · 0.34](https://github.com/akiralereal/suoying/releases/download/v0.34/suoying-0.34-380-universal.apk) |
-| Android 7.0–8.1 且支持 32 位 ARM 应用的电视盒子 | [下载兼容版 APK · 0.34](https://github.com/akiralereal/suoying/releases/download/v0.34/suoying-0.34-380-compat-universal.apk) |
+| Android 9 及以上的手机、平板或电视 | [下载正式版 APK · 0.35](https://github.com/akiralereal/suoying/releases/download/v0.35/suoying-0.35-390-universal.apk) |
+| Android 7.0–8.1 且支持 32 位 ARM 应用的电视盒子 | [下载兼容版 APK · 0.35](https://github.com/akiralereal/suoying/releases/download/v0.35/suoying-0.35-390-compat-universal.apk) |
 
 电视上可以把 APK 复制到 U 盘，用电视的文件管理器打开安装。每个版本的更新说明和文件校验值都在[发布记录](https://github.com/akiralereal/suoying/releases)中。
 
